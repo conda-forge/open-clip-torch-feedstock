@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: open-clip-torch
-  version: "4.2.2"
+  version: "4.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/mlfoundations/open_clip/archive/v${{ version }}.tar.gz
-  sha256: 7852a3d6e4d4d54593f56d38c66ea09570b0d25f3a43f811ab9addaa00405832
+  sha256: 2217f85c3f0b21d01db7f1709dec5c66eb5d4196a44d438eade40d0f790cd37e
 
 build:
   number: 0
